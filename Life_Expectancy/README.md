@@ -4,7 +4,6 @@
 Clean a country-level health dataset and explore how life expectancy changed over time and how it differs by GDP and development status.
 
 ## Data
-- Source: [ADD SOURCE AND LINK]
 - Raw file: 2,941 rows, 193 countries, years labelled 2007 to 2022
 - Columns used include Country, Year, Status, Life expectancy, Adult Mortality, GDP and BMI
 
