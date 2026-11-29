@@ -1,6 +1,6 @@
 # Data Analytics Portfolio
 
-SQL and data analysis projects by Spondon.
+SQL and data analysis projects.
 
 | No. | Project | Tools | Topics |
 |---|---|---|---|
