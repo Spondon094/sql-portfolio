@@ -37,5 +37,3 @@ These are descriptive comparisons and do not show cause. Averages are not weight
 ## Tools
 MySQL, MySQL Workbench
 
-## Credit
-[ADD COURSE OR TUTORIAL NAME AND LINK, AND WHAT YOU CHANGED YOURSELF]
