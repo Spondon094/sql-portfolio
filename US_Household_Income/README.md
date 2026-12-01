@@ -51,5 +51,3 @@ State and type values are unweighted averages across rows, not household-level f
 ## Tools
 MySQL, MySQL Workbench
 
-## Credit
-[ADD COURSE OR TUTORIAL NAME AND LINK, AND WHAT YOU CHANGED YOURSELF]
