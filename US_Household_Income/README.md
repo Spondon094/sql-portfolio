@@ -6,7 +6,6 @@
 Clean US household income data and explore how land area and income differ across states and place types.
 
 ## Data
-- Source: [ADD SOURCE AND LINK]
 - Household table: 32,533 raw rows
 - Statistics table: 32,526 raw rows, with mean and median income
 - The two tables are joined on `id`
