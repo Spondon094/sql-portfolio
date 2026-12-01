@@ -1,6 +1,6 @@
 # SQL Portfolio
 
-SQL projects by Spondon, covering data cleaning and exploratory data analysis (EDA) in MySQL.
+These SQL projects covering data cleaning and exploratory data analysis (EDA) in MySQL.
 
 ## Projects
 
